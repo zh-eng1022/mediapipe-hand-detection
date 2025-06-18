@@ -1,0 +1,13 @@
+
+train: E:\study\大三下\深度学习\体感游戏\yolov8\mydataset\train
+val: E:\study\大三下\深度学习\体感游戏\yolov8\mydataset\valid
+
+nc: 6
+names: ['A','B','D','V','F','Y']
+
+roboflow:
+  workspace: 1-gdgux
+  project: hand-gestures-yolov8-lb9u9
+  version: 1
+  license: CC BY 4.0
+  url: https://app.roboflow.com/1-gdgux/hand-gestures-yolov8-lb9u9/1

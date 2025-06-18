@@ -1,0 +1,8 @@
+这个项目使用mediapipe完成手势识别
+
+1.mydataset处理好的数据集
+valid子文件夹下的mlp_model.pkl文件是用mediapipe和MLP训练好的模型
+2.data_process.py处理数据集里面的标注文件
+3.mediapipe_train.py用于训练模型，并且给出模型性能指标
+4.model_video_test.py使用预训练模型在实时视频流检测
+5.mouse control.py用食指控制鼠标，用于游戏开始界面
